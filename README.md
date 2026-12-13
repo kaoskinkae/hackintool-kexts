@@ -4,6 +4,8 @@
 >
 > **headkaze (Ben Baker)** develops [Hackintool](https://github.com/benbaker76/Hackintool). **aluveitie** publishes [RadeonSensor](https://github.com/aluveitie/RadeonSensor). This walkthrough shows how to add the latter to a local copy of the former.
 
+[![focus · RadeonSensor](https://img.shields.io/badge/focus-RadeonSensor-166b72?style=flat)](https://github.com/kaoskinkae/hackintool-kexts#readme)
+
 This example adds [RadeonSensor](https://github.com/aluveitie/RadeonSensor) to Hackintool's local kext catalog. Check the project's releases first so you can match the entry to the published asset names.
 
 ## Edit a copy of the app
