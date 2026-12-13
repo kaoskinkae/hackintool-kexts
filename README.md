@@ -8,7 +8,7 @@
 
 This example adds [RadeonSensor](https://github.com/aluveitie/RadeonSensor) to Hackintool's local kext catalog. Check the project's releases first so you can match the entry to the published asset names.
 
-[RadeonSensor · Authors, RX 560 report, GPU compatibility and all 18 releases](https://github.com/kaoskinkae/hackintool-kexts/blob/main/RadeonSensor.md)
+[RadeonSensor · Authors, RX 560 report, GPU compatibility and all 18 releases](https://github.com/kaoskinkae/RadeonSensor-Info)
 
 ## Upstream releases · 2026-12-13
 
