@@ -1,5 +1,7 @@
 # Adding a kext repository to Hackintool
 
+[Hackintool 5.0.13 · Spanish localization review](https://github.com/kaoskinkae/Hackintool-es) · [Upstream request #262](https://github.com/benbaker76/Hackintool/issues/262)
+
 > **Original work and credits**
 >
 > **headkaze (Ben Baker)** develops [Hackintool](https://github.com/benbaker76/Hackintool). **aluveitie** created [RadeonSensor](https://github.com/aluveitie/RadeonSensor). This walkthrough shows how to add the latter to a local copy of the former.
