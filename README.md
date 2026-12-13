@@ -1,5 +1,9 @@
 # Adding a kext repository to Hackintool
 
+> **Original work and credits**
+>
+> **headkaze (Ben Baker)** develops [Hackintool](https://github.com/benbaker76/Hackintool). **aluveitie** publishes [RadeonSensor](https://github.com/aluveitie/RadeonSensor). This walkthrough shows how to add the latter to a local copy of the former.
+
 This example adds [RadeonSensor](https://github.com/aluveitie/RadeonSensor) to Hackintool's local kext catalog. Check the project's releases first so you can match the entry to the published asset names.
 
 ## Edit a copy of the app
