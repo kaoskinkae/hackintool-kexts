@@ -2,21 +2,36 @@
 
 **[Aluveitie](https://github.com/aluveitie)** created the original [RadeonSensor](https://github.com/aluveitie/RadeonSensor) and published [0.3.3](https://github.com/aluveitie/RadeonSensor/releases/tag/0.3.3) on March 3, 2023. The [main source file](https://github.com/aluveitie/RadeonSensor/blob/0.3.3/RadeonSensor/RadeonSensor.cpp) names Aluveitie. The temperature code builds on **Slice’s RadeonMonitor** from [FakeSMC](https://github.com/CloverHackyColor/FakeSMC3_with_plugins). The project also credits [SMCAMDProcessor](https://github.com/trulyspinach/SMCAMDProcessor).
 
-The original repository is archived. Its handoff to NootInc now leads to [ChefKissInc/SMCRadeonSensors](https://github.com/ChefKissInc/SMCRadeonSensors), which points to [the successor project](https://git.chefkiss.dev/AppleHax/SMCRadeonSensors). The table below covers the original 0.3.3 release only.
+The original repository is archived. Its handoff to NootInc now leads to [ChefKissInc/SMCRadeonSensors](https://github.com/ChefKissInc/SMCRadeonSensors), which points to [the successor project](https://git.chefkiss.dev/AppleHax/SMCRadeonSensors). The GPU ID table below covers the original 0.3.3 release only.
 
 ## What it does
 
 RadeonSensor reads the GPU temperature. RadeonGadget displays it in the menu bar. The optional SMCRadeonGPU plugin makes the reading available to monitoring tools through VirtualSMC. The original project lists macOS Catalina 10.15 or later and Lilu as requirements.
 
-## Graphics cards
+## macOS compatibility
 
-**Reported working by kaoskinkae — Radeon RX 560 (Polaris).** This is a personal report of temperature monitoring. The exact PCI ID and macOS build were not recorded.
+**Confirmed by kaoskinkae on one system:** Radeon RX 560 (Polaris) temperature monitoring works with **aluveitie’s RadeonSensor on macOS Tahoe 26**. The precise macOS build, installed kext version and PCI ID were not recorded.
+
+| macOS | RadeonSensor · aluveitie | SMCRadeonSensors 2.4.0 · ChefKiss |
+| --- | --- | --- |
+| Tahoe 26 | **RX 560 owner report** | Meets minimum, untested here |
+| Sequoia 15 | Meets minimum | Meets minimum |
+| Sonoma 14 | Meets minimum | Meets minimum |
+| Ventura 13 | Meets minimum | Meets minimum |
+| Monterey 12 | Meets minimum | Meets minimum |
+| Big Sur 11 | Meets minimum | Meets minimum |
+| Catalina 10.15 | Published minimum | Meets minimum |
+| Mojave 10.14 | Below minimum | Published minimum |
+
+“Meets minimum” refers only to the OS version. GPU drivers, the exact card and compatible dependencies still matter. The [original project](https://github.com/aluveitie/RadeonSensor#supported-gpus) lists Catalina or later. [ChefKiss 2.4.0](https://git.chefkiss.dev/AppleHax/SMCRadeonSensors/src/tag/2.4.0) lists Mojave or later, Lilu and VirtualSMC. Its [release notes](https://git.chefkiss.dev/AppleHax/SMCRadeonSensors/releases/tag/2.4.0) describe a single plugin replacing the older pair, without RadeonGadget.
+
+## Graphics cards
 
 The examples below match the [device ranges in RadeonCard.cpp](https://github.com/aluveitie/RadeonSensor/blob/0.3.3/RadeonSensor/RadeonCard.cpp) with [Dortania’s AMD model and PCI ID tables](https://dortania.github.io/GPU-Buyers-Guide/modern-gpus/amd-gpu.html). A matching ID indicates a code path for reading temperature. It cannot establish accuracy, graphics acceleration or compatibility with every macOS version.
 
 | GPU family | Example Radeon cards | Example PCI device ID | Evidence |
 | --- | --- | --- | --- |
-| Polaris | **RX 560** | `67FF` | Owner report for the model |
+| Polaris | **RX 560** | `67FF` | Owner report · macOS Tahoe 26 |
 | Polaris | RX 470, 480, 570, 580 | `67DF` | ID match |
 | Vega 10 | RX Vega 56, 64 | `687F` | ID match |
 | Vega 20 | Radeon VII | `66AF` | ID match |
