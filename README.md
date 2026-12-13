@@ -2,15 +2,17 @@
 
 > **Original work and credits**
 >
-> **headkaze (Ben Baker)** develops [Hackintool](https://github.com/benbaker76/Hackintool). **aluveitie** publishes [RadeonSensor](https://github.com/aluveitie/RadeonSensor). This walkthrough shows how to add the latter to a local copy of the former.
+> **headkaze (Ben Baker)** develops [Hackintool](https://github.com/benbaker76/Hackintool). **aluveitie** created [RadeonSensor](https://github.com/aluveitie/RadeonSensor). This walkthrough shows how to add the latter to a local copy of the former.
 
 [![focus · RadeonSensor](https://img.shields.io/badge/focus-RadeonSensor-166b72?style=flat)](https://github.com/kaoskinkae/hackintool-kexts#readme)
 
 This example adds [RadeonSensor](https://github.com/aluveitie/RadeonSensor) to Hackintool's local kext catalog. Check the project's releases first so you can match the entry to the published asset names.
 
+[RadeonSensor · Authors, RX 560 report, GPU compatibility and all 18 releases](https://github.com/kaoskinkae/hackintool-kexts/blob/main/RadeonSensor.md)
+
 ## Upstream releases · 2026-12-13
 
-[aluveitie/RadeonSensor 0.3.3](https://github.com/aluveitie/RadeonSensor/releases/tag/0.3.3) includes RadeonSensor and SMCRadeonGPU. Match the archive name to the catalog entry.
+[aluveitie/RadeonSensor 0.3.3](https://github.com/aluveitie/RadeonSensor/releases/tag/0.3.3) is the final original release and includes RadeonSensor and SMCRadeonGPU. The successor is [SMCRadeonSensors 2.4.0](https://git.chefkiss.dev/AppleHax/SMCRadeonSensors/releases/tag/2.4.0). Match the archive name to the catalog entry.
 
 [Verified package names, authors and checksums](https://github.com/kaoskinkae/kaoskinkae/blob/main/KEXTS.md)
 
