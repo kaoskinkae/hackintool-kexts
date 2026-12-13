@@ -8,6 +8,12 @@
 
 This example adds [RadeonSensor](https://github.com/aluveitie/RadeonSensor) to Hackintool's local kext catalog. Check the project's releases first so you can match the entry to the published asset names.
 
+## Upstream releases · 2026-12-13
+
+[aluveitie/RadeonSensor 0.3.3](https://github.com/aluveitie/RadeonSensor/releases/tag/0.3.3) includes RadeonSensor and SMCRadeonGPU. Match the archive name to the catalog entry.
+
+[Verified package names, authors and checksums](https://github.com/kaoskinkae/kaoskinkae/blob/main/KEXTS.md)
+
 ## Edit a copy of the app
 
 Changing a signed app bundle can invalidate its signature. Keep the original application intact. An update may replace your customized catalog.
