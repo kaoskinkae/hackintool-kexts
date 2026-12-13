@@ -26,4 +26,36 @@ The examples below match the [device ranges in RadeonCard.cpp](https://github.co
 
 The RX 580 2048SP and RX 590 GME with ID `6FDF` fall outside the original Polaris ranges. Earlier cards have separate code paths for Tahiti, Pitcairn, Verde, Hawaii, Tonga and other chips. Check the device ID before relying on a model name alone.
 
+## Release history
+
+**Original project · [RadeonSensor 0.3.3](https://github.com/aluveitie/RadeonSensor/releases/tag/0.3.3)** is the final stable release by aluveitie. Its archive contains `RadeonSensor.kext` and `SMCRadeonGPU.kext`.
+
+| Published | Release | Status |
+| --- | --- | --- |
+| 2021-10-03 | [0.1.0](https://github.com/aluveitie/RadeonSensor/releases/tag/0.1.0) | Pre-release |
+| 2021-10-06 | [0.1.1](https://github.com/aluveitie/RadeonSensor/releases/tag/0.1.1) | Pre-release |
+| 2021-10-06 | [0.1.2](https://github.com/aluveitie/RadeonSensor/releases/tag/0.1.2) | Pre-release |
+| 2021-11-01 | [0.2.0](https://github.com/aluveitie/RadeonSensor/releases/tag/0.2.0) | Pre-release |
+| 2021-11-04 | [0.3.0](https://github.com/aluveitie/RadeonSensor/releases/tag/0.3.0) | Pre-release |
+| 2021-11-07 | [0.3.1](https://github.com/aluveitie/RadeonSensor/releases/tag/0.3.1) | Stable |
+| 2023-02-15 | [0.3.2](https://github.com/aluveitie/RadeonSensor/releases/tag/0.3.2) | Pre-release |
+| 2023-03-03 | [0.3.3](https://github.com/aluveitie/RadeonSensor/releases/tag/0.3.3) | Stable |
+
+**Successor · [SMCRadeonSensors 2.4.0](https://git.chefkiss.dev/AppleHax/SMCRadeonSensors/releases/tag/2.4.0)** is the latest stable version checked on December 13, 2026. The [ChefKiss release](https://github.com/ChefKissInc/SMCRadeonSensors/releases/tag/2.4.0) provides separate DEBUG and RELEASE builds. The RELEASE archive contains a single `SMCRadeonSensors.kext` reporting version 2.4.0. The RX 560 report above applies only to the original project.
+
+| Published | Release | Status |
+| --- | --- | --- |
+| 2023-06-24 | [1.0.0](https://github.com/ChefKissInc/SMCRadeonSensors/releases/tag/v1.0.0) | Stable |
+| 2023-07-08 | [1.1.0](https://github.com/ChefKissInc/SMCRadeonSensors/releases/tag/v1.1.0) | Stable |
+| 2023-09-13 | [1.2.0](https://github.com/ChefKissInc/SMCRadeonSensors/releases/tag/v1.2.0) | Stable |
+| 2023-09-16 | [1.3.0](https://github.com/ChefKissInc/SMCRadeonSensors/releases/tag/v1.3.0) | Stable |
+| 2024-04-20 | [2.0.0](https://github.com/ChefKissInc/SMCRadeonSensors/releases/tag/v2.0.0) | Stable |
+| 2024-05-25 | [2.1.0](https://github.com/ChefKissInc/SMCRadeonSensors/releases/tag/v2.1.0) | Stable |
+| 2024-05-25 | [2.2.0](https://github.com/ChefKissInc/SMCRadeonSensors/releases/tag/v2.2.0) | Stable |
+| 2024-08-30 | [2.3.0](https://github.com/ChefKissInc/SMCRadeonSensors/releases/tag/v2.3.0) | Stable |
+| 2024-10-27 | [2.3.1](https://github.com/ChefKissInc/SMCRadeonSensors/releases/tag/2.3.1) | Stable |
+| 2025-11-14 | [2.4.0](https://github.com/ChefKissInc/SMCRadeonSensors/releases/tag/2.4.0) | Stable |
+
+[Verified archive checksums](https://github.com/kaoskinkae/kaoskinkae/blob/main/KEXTS.md#aluveitieradeonsensor--033)
+
 [Original author’s release archive](https://github.com/aluveitie/RadeonSensor/releases) · [Hackintool catalog example](https://github.com/kaoskinkae/hackintool-kexts)
