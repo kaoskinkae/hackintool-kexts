@@ -32,3 +32,5 @@ Save the file and reopen the copy. Look for **RadeonSensors** in the kext list. 
 ![Screenshot](https://github.com/user-attachments/assets/e0f654a9-66a8-4a05-8be4-062fa4d17e2a)
 
 ![Screenshot](https://github.com/user-attachments/assets/ad687e11-8a47-44b3-bae4-2a7d4a1a1918)
+
+[![GitHub · kaoskinkae | YouTube · Hackintosh España — More than a club...](https://raw.githubusercontent.com/kaoskinkae/kaoskinkae/main/assets/signature.svg)](https://www.youtube.com/channel/UC9ZWGmlQehkUruNIhNRYwBw)
